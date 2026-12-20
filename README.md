@@ -1,6 +1,6 @@
 # 📚 Bookshelf Management System
 
-A simple **Bookshelf Management System** developed using the C programming language as part of the **Operating System (CSE 325)** course at East West University.
+A simple **Bookshelf Management System** developed using the C programming language.
 
 This project demonstrates fundamental Operating System concepts, particularly **multithreading, process synchronization, mutual exclusion, and semaphore-based thread coordination**. It allows users to manage a simple book inventory while demonstrating how shared resources can be accessed safely in a multithreaded environment.
 
@@ -95,21 +95,6 @@ Through this project, we gained practical experience in:
 - Managing shared resources in concurrent environments.
 - Understanding critical sections and safe concurrent execution.
 
-## 🎓 Academic Information
-
-- **Course:** Operating System
-- **Course Code:** CSE 325
-- **Section:** 11
-- **Semester:** Fall 2025
-- **University:** East West University
-
-## 👥 Project Contributors
-
-- Fahim Abrar Chowdhury
-- Md Julfiker Hossain
-- Md Shakil Hossain Saikat
-- Khaled Habibullah
-
 ---
 
-*This project was developed as an academic project to demonstrate practical applications of Operating System concepts using C and POSIX threads.*
+*This project demonstrates the practical application of Operating System concepts using C and POSIX threads.*
