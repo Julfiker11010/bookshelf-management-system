@@ -1,5 +1,7 @@
 # 📚 Bookshelf Management System
 
+I deIveloped this Bookshelf Management System as a group project for my Operating System (CSE 325) course
+
 A simple **Bookshelf Management System** developed using the C programming language.
 
 This project demonstrates fundamental Operating System concepts, particularly **multithreading, process synchronization, mutual exclusion, and semaphore-based thread coordination**. It allows users to manage a simple book inventory while demonstrating how shared resources can be accessed safely in a multithreaded environment.
